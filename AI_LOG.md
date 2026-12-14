@@ -1,60 +1,25 @@
-\# AI Tech Consultant – AI Development Log
-
-
-
-\## AI-Assisted Development
-
-
-
+﻿# AI Tech Consultant – AI Development Log
+## AI-Assisted Development
 AI assistance was used during development to:
-
-\- Understand project requirements and break them into smaller tasks.
-
-\- Explore Python, FastAPI, embeddings, vector databases, and multi-agent workflows.
-
-\- Debug errors and improve application code.
-
-\- Develop and review automated tests.
-
-\- Prepare project documentation.
-
-
-
-\## Development Decisions
-
-
-
-\- Python was used for all three tasks to maintain a consistent implementation.
-
-\- FastAPI was selected to expose the Knowledge Brain functionality.
-
-\- Sentence Transformers and ChromaDB were used for semantic search.
-
-\- Anthropic Claude was used for model-generated answers and drafts.
-
-\- Human review was included in the Inbox Agent workflow.
-
-
-
-\## Testing and Debugging
-
-
-
-Each task was run and tested during development. Issues were investigated using terminal output, API responses, and Pytest results.
-
-
-
-The project includes automated tests for the implemented functionality. Further testing is required for production readiness.
-
-
-
-\## Limitations
-
-
-
-\- Email sending is simulated.
-
-\- Model comparison and detailed performance measurements remain future work.
-
-\- Additional edge-case testing and independent evaluation are recommended.
-
+- Understand the assignment requirements and divide the work into three tasks.
+- Learn and implement Python, FastAPI, embeddings, vector databases, and multi-agent workflows.
+- Debug errors and improve application code.
+- Develop and review automated tests.
+- Prepare project documentation.
+## Development Decisions
+- Python was used for all three tasks to maintain a consistent implementation.
+- FastAPI exposes the Knowledge Brain functionality.
+- Sentence Transformers and ChromaDB support semantic search.
+- Anthropic Claude generates model-based answers and reply drafts.
+- Human review and approval gates were included in the workflows.
+- JSON files store expert answers, feedback, and approval history.
+## Testing and Debugging
+- Pytest was used to test the three applications.
+- The latest full test run passed 30 tests: 10 per task.
+- Additional standalone checks covered duplicate expert tasks, duplicate expert answers, and proposal approval.
+- More tests are needed to reach the assignment target of 20 tests per task.
+## Limitations and Future Improvements
+- Email sending is simulated; no live email account is connected.
+- Expert answers are stored separately from ChromaDB and use basic word-overlap matching.
+- Model comparison and detailed cost and latency measurements remain future work.
+- Additional edge-case testing and production-readiness improvements are recommended.

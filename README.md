@@ -88,6 +88,16 @@ python -m uvicorn main:app --app-dir task1_knowledge_brain/app --host 127.0.0.1 
 
 Open http://127.0.0.1:8000/docs
 
+### Expert Knowledge Workflow
+
+The API also supports expert review when documentation is unavailable:
+
+- `POST /expert-tasks` – Create an expert task.
+- `GET /expert-tasks` – View expert tasks.
+- `POST /expert-tasks/{task_id}/answer` – Submit an expert answer.
+
+These endpoints are available in the FastAPI Swagger documentation.
+
 ### Task 2 – Inbox Agent
 
 Keep Task 1 API running in another terminal.

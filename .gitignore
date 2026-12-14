@@ -10,3 +10,5 @@ __pycache__/
 
 # Temporary test image
 large_test.png
+task1_knowledge_brain/data/expert_tasks.json
+task1_knowledge_brain/data/expert_knowledge.json
