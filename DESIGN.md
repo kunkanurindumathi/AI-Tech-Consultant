@@ -1,11 +1,11 @@
-ï»¿# AI Tech Consultant â€“ System Design
+# AI Tech Consultant – System Design
 ## 1. Architecture Overview
 AI Tech Consultant consists of three connected Python applications.
-- **Task 1 â€“ Knowledge Brain:** Collects Brilliant Directories documentation, processes articles, creates embeddings, stores searchable knowledge, and answers questions through a FastAPI service.
-- **Task 2 â€“ Inbox Agent:** Classifies customer emails, retrieves relevant knowledge, generates reply drafts, and supports human approval.
-- **Task 3 â€“ Meeting to Scope of Work:** Extracts requirements from meeting transcripts, checks product capabilities, tracks changes, estimates effort, and generates proposals.
+- **Task 1 – Knowledge Brain:** Collects Brilliant Directories documentation, processes articles, creates embeddings, stores searchable knowledge, and answers questions through a FastAPI service.
+- **Task 2 – Inbox Agent:** Classifies customer emails, retrieves relevant knowledge, generates reply drafts, and supports human approval.
+- **Task 3 – Meeting to Scope of Work:** Extracts requirements from meeting transcripts, checks product capabilities, tracks changes, estimates effort, and generates proposals.
 Task 1 acts as the shared knowledge service for Tasks 2 and 3. The applications communicate through HTTP API requests.
-## 2. Task 1 â€“ Knowledge Brain
+## 2. Task 1 – Knowledge Brain
 ### Data Collection
 The scraper collects documentation from the Brilliant Directories Solution Center sitemap. It supports processing articles and maintaining local data.
 ### Processing and Storage
@@ -20,7 +20,7 @@ When the documentation search finds no relevant articles, the system can create 
 Expert questions and answers are stored separately in JSON files. The system can search these saved answers and reuse relevant information in later responses.
 Repeated pending questions reuse an existing task, and repeated expert answers are not stored twice.
 The expert knowledge store currently uses basic word-overlap matching rather than semantic vector search.
-## 3. Task 2 â€“ Inbox Agent
+## 3. Task 2 – Inbox Agent
 The Inbox Agent follows this workflow:
 1. Reads sample customer emails.
 2. Classifies each email into a category.
@@ -32,7 +32,7 @@ The Inbox Agent follows this workflow:
 Automatic sending is controlled by an approval tracker. It requires 20 unchanged approvals and five successful quality checks for the email category.
 An edited response resets the unchanged approval count. A failed quality check also resets the count.
 Email delivery is simulated and is not connected to a live email account.
-## 4. Task 3 â€“ Meeting to Scope of Work
+## 4. Task 3 – Meeting to Scope of Work
 The Meeting to Scope of Work workflow:
 1. Reads meeting transcripts.
 2. Extracts customer requirements.
@@ -69,7 +69,7 @@ The current workflow records the approval result locally. It does not automatica
 - Errors in API processing are handled without exposing internal exception details to API users.
 ## 7. Limitations
 - Task 2 uses sample emails and simulated sending, not a live email account.
-- The current test suite contains 10 automated tests per task; the assignment target of 20 per task has not been reached.
+- The current test suite contains 20 automated tests per task, with 60 tests passing across all three tasks.
 - Expert answers are stored separately from the ChromaDB documentation index.
 - Expert answer matching uses basic word overlap.
 - The quality of answers depends on documentation coverage and retrieval quality.
@@ -77,3 +77,4 @@ The current workflow records the approval result locally. It does not automatica
 - Model comparisons and detailed cost and latency measurements have not yet been completed.
 - Daily scheduling is configured in the development environment and must be configured separately on another machine.
 - Proposal approval is recorded locally and does not perform external client delivery.
+

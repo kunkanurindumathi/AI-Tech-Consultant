@@ -1,11 +1,11 @@
-ï»¿# AI Tech Consultant â€“ Evaluation
+# AI Tech Consultant – Evaluation
 ## 1. Testing Approach
-The project uses Pytest to check important application behavior across its three components.
+The project uses Pytest to check application behavior across its three components.
 Tests are organized by task:
-- `task1_knowledge_brain/tests/` â€“ Knowledge Brain API tests.
-- `task2_inbox_agent/tests/` â€“ Email classification and approval tracker tests.
-- `task3_meeting_to_sow/tests/` â€“ Meeting requirement extraction, change tracking, task estimation, and proposal tests.
-## 2. Task 1 â€“ Knowledge Brain
+- `task1_knowledge_brain/tests/` – Knowledge Brain API and expert workflow tests.
+- `task2_inbox_agent/tests/` – Email classification and approval tracker tests.
+- `task3_meeting_to_sow/tests/` – Meeting requirement extraction, change tracking, task estimation, and proposal tests.
+## 2. Task 1 – Knowledge Brain
 Automated tests cover:
 - API availability and health.
 - Question submission through `/ask`.
@@ -14,10 +14,14 @@ Automated tests cover:
 - Image-question submission through `/ask-with-image`.
 - Invalid, empty, and oversized image handling.
 - Image-answer generation and error handling.
-Manual testing was also performed through the FastAPI Swagger interface. The expert workflow was tested for task creation, expert answers, and reuse of saved answers.
-Additional checks confirmed that repeated pending questions reuse an existing task and repeated expert answers are not saved twice.
-**Automated result: 10 tests passed.**
-## 3. Task 2 â€“ Inbox Agent
+- Expert task creation and unique IDs.
+- Reuse of duplicate pending tasks.
+- Handling of different questions.
+- Expert answers, saved knowledge, and knowledge search.
+- Unknown task IDs and prevention of overwriting answered tasks.
+Manual testing was also performed through the FastAPI Swagger interface.
+**Automated result: 20 tests passed.**
+## 3. Task 2 – Inbox Agent
 Automated tests cover:
 - Email classification.
 - Classification of all 50 sample emails.
@@ -25,9 +29,13 @@ Automated tests cover:
 - Approval count thresholds.
 - Quality-check behavior.
 - Resetting approvals after an edited response.
+- Classification of additional email categories.
+- Separate approval counts for different categories.
+- Keeping only the latest five quality checks.
+- Migration of older approval history.
 An end-to-end run processed sample customer emails and demonstrated classification, knowledge retrieval, draft generation, human review, and simulated sending.
-**Automated result: 10 tests passed.**
-## 4. Task 3 â€“ Meeting to Scope of Work
+**Automated result: 20 tests passed.**
+## 4. Task 3 – Meeting to Scope of Work
 Automated tests cover:
 - Requirement extraction.
 - Follow-up requirement updates.
@@ -36,25 +44,27 @@ Automated tests cover:
 - Proposal generation.
 - Empty and unknown requirements.
 - Duplicate follow-up requirements.
+- Extraction of business profile, membership plan, mobile design, and appointment requirements.
+- Estimation of known and unknown requirements.
+- Replacement and tracking of follow-up requirements.
+- Proposal inclusion of clarifications and out-of-scope items.
 An end-to-end run processed meeting transcripts and checked product capabilities through the Knowledge Brain API.
-The proposal workflow also includes a human approval gate. Separate checks verified that YES is accepted and NO is rejected.
-**Automated result: 10 tests passed.**
+The proposal workflow also includes a human approval gate.
+**Automated result: 20 tests passed.**
 ## 5. Test Execution and Results
 Run all tests from the project root:
-`python -m pytest -v`
+`python -m pytest task1_knowledge_brain/tests task2_inbox_agent/tests task3_meeting_to_sow/tests -v`
 Latest execution result on 14 December 2026:
-- Task 1: 10 passed.
-- Task 2: 10 passed.
-- Task 3: 10 passed.
-- **Total: 30 passed in 25.96 seconds.**
+- Task 1: 20 passed.
+- Task 2: 20 passed.
+- Task 3: 20 passed.
+- **Total: 60 passed in 34.00 seconds.**
 - Failed tests: 0.
-The current automated test suite contains 10 tests per task. The assignment target of 20 tests per task has not yet been reached.
-Additional standalone checks for duplicate expert tasks, duplicate expert answers, and proposal approval logic also passed. These checks are not included in the 30 Pytest tests.
+The automated test target of at least 20 tests per task has been achieved.
 ## 6. Limitations and Future Evaluation
 - The current evaluation does not establish production-level accuracy.
 - A larger independent test dataset is needed to measure classification and answer quality.
 - Model comparisons and detailed cost and latency measurements have not yet been completed.
-- More edge cases and failure scenarios should be tested.
 - Human approval and safety behavior should be evaluated before enabling real-world automation.
 - Inbox email sending is simulated; real email delivery has not been implemented.
 - Expert answers are stored separately from the ChromaDB documentation index and use basic word-overlap matching.

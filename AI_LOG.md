@@ -1,4 +1,4 @@
-﻿# AI Tech Consultant – AI Development Log
+# AI Tech Consultant � AI Development Log
 ## AI-Assisted Development
 AI assistance was used during development to:
 - Understand the assignment requirements and divide the work into three tasks.
@@ -15,11 +15,12 @@ AI assistance was used during development to:
 - JSON files store expert answers, feedback, and approval history.
 ## Testing and Debugging
 - Pytest was used to test the three applications.
-- The latest full test run passed 30 tests: 10 per task.
+- The latest full test run passed 60 tests: 20 per task, with zero failures.
 - Additional standalone checks covered duplicate expert tasks, duplicate expert answers, and proposal approval.
-- More tests are needed to reach the assignment target of 20 tests per task.
+- The assignment target of at least 20 tests per task has been achieved.
 ## Limitations and Future Improvements
 - Email sending is simulated; no live email account is connected.
 - Expert answers are stored separately from ChromaDB and use basic word-overlap matching.
 - Model comparison and detailed cost and latency measurements remain future work.
 - Additional edge-case testing and production-readiness improvements are recommended.
+
