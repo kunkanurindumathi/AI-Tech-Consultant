@@ -53,3 +53,75 @@ def test_ask_returns_answer(monkeypatch):
 def test_ask_requires_question():
     response = client.post("/ask", json={})
     assert response.status_code == 422
+
+
+def test_ask_handles_generation_error(monkeypatch):
+    def fake_generate_answer(question):
+        raise Exception("API error")
+
+    monkeypatch.setattr(main, "generate_answer", fake_generate_answer)
+
+    response = client.post("/ask", json={"question": "Test question"})
+
+    assert response.status_code == 500
+
+
+def test_image_rejects_unsupported_file():
+    response = client.post(
+        "/ask-with-image",
+        data={"question": "Describe this image"},
+        files={"image": ("test.txt", b"hello", "text/plain")}
+    )
+
+    assert response.status_code == 400
+
+
+def test_image_rejects_empty_file():
+    response = client.post(
+        "/ask-with-image",
+        data={"question": "Describe this image"},
+        files={"image": ("empty.png", b"", "image/png")}
+    )
+
+    assert response.status_code == 400
+
+
+def test_image_rejects_large_file():
+    response = client.post(
+        "/ask-with-image",
+        data={"question": "Describe this image"},
+        files={"image": ("large.png", b"x" * (5 * 1024 * 1024 + 1), "image/png")}
+    )
+
+    assert response.status_code == 400
+
+
+def test_image_returns_answer(monkeypatch):
+    def fake_generate_answer(question, image_data, content_type):
+        return {"answer": "Image description", "sources": []}
+
+    monkeypatch.setattr(main, "generate_answer", fake_generate_answer)
+
+    response = client.post(
+        "/ask-with-image",
+        data={"question": "Describe this image"},
+        files={"image": ("test.png", b"image data", "image/png")}
+    )
+
+    assert response.status_code == 200
+    assert response.json()["answer"] == "Image description"
+
+
+def test_image_handles_generation_error(monkeypatch):
+    def fake_generate_answer(question, image_data, content_type):
+        raise Exception("Image API error")
+
+    monkeypatch.setattr(main, "generate_answer", fake_generate_answer)
+
+    response = client.post(
+        "/ask-with-image",
+        data={"question": "Describe this image"},
+        files={"image": ("test.png", b"image data", "image/png")}
+    )
+
+    assert response.status_code == 500

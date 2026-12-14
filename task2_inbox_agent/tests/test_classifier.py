@@ -36,3 +36,24 @@ def test_category_counts():
 
     for count in category_counts.values():
         assert count == 5
+
+
+
+def test_logo_email_classification():
+    email = {"subject": "Logo problem", "body": "I need to update my logo."}
+    assert classify_email(email) == "logo_and_branding"
+
+
+def test_payment_email_classification():
+    email = {"subject": "Payment issue", "body": "My billing is incorrect."}
+    assert classify_email(email) == "payments"
+
+
+def test_unknown_email_classification():
+    email = {"subject": "Hello", "body": "I have a general question."}
+    assert classify_email(email) == "other"
+
+
+def test_existing_category_is_normalized():
+    email = {"subject": "Question", "body": "Help", "category": "Website Design"}
+    assert classify_email(email) == "website_design"

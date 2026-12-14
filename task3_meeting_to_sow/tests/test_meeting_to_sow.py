@@ -81,3 +81,46 @@ def test_proposal_generation():
     assert "Stripe" in proposal
     assert "Appointment booking" in proposal
     assert "Total Estimated Hours: 8" in proposal
+
+def test_empty_requirements_estimation():
+    result = estimate_tasks([])
+
+    assert result["tasks"] == []
+    assert result["total_estimated_hours"] == 0
+
+
+def test_unknown_requirement_uses_default_hours():
+    result = estimate_tasks(["Custom feature"])
+
+    assert result["tasks"][0]["estimated_hours"] == 4
+    assert result["total_estimated_hours"] == 4
+
+
+def test_multiple_requirements_total_hours():
+    result = estimate_tasks([
+        "Business profiles",
+        "Online payments"
+    ])
+
+    assert result["total_estimated_hours"] == 20
+    assert len(result["tasks"]) == 2
+
+
+def test_followup_without_previous_requirements():
+    result = merge_followup_requirements(
+        ["Business profiles"],
+        ["Appointment booking"],
+        False
+    )
+
+    assert result == ["Appointment booking"]
+
+
+def test_duplicate_followup_requirement():
+    result = merge_followup_requirements(
+        ["Business profiles"],
+        ["Business profiles", "Appointment booking"],
+        True
+    )
+
+    assert result == ["Business profiles", "Appointment booking"]

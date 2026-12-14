@@ -26,25 +26,29 @@ Tests are organized by task:
 
 
 
-The Knowledge Brain was manually tested using customer questions through its API.
-
-
-
-Checks performed:
+Automated tests cover:
 
 \- API availability and health.
 
 \- Question submission through `/ask`.
 
-\- Retrieval of relevant documentation.
+\- Required question validation.
 
-\- Generation of answers using retrieved context.
+\- Generation error handling.
 
 \- Image-question submission through `/ask-with-image`.
 
+\- Invalid, empty, and oversized image handling.
+
+\- Image-answer generation and error handling.
 
 
-The API was also tested using the FastAPI Swagger interface.
+
+Manual testing was also performed through the FastAPI Swagger interface. Retrieval and answer generation were checked using customer questions.
+
+
+
+\*\*Automated result: 10 tests passed.\*\*
 
 
 
@@ -56,7 +60,9 @@ Automated tests cover:
 
 \- Email classification.
 
-\- Approval tracking.
+\- Classification of all 50 sample emails.
+
+\- Category counts and specific email categories.
 
 \- Approval count thresholds.
 
@@ -67,6 +73,10 @@ Automated tests cover:
 
 
 An end-to-end run processed sample customer emails and demonstrated classification, knowledge retrieval, draft generation, human review, and simulated sending.
+
+
+
+\*\*Automated result: 10 tests passed.\*\*
 
 
 
@@ -86,25 +96,49 @@ Automated tests cover:
 
 \- Proposal generation.
 
+\- Empty and unknown requirements.
+
+\- Duplicate follow-up requirements.
+
 
 
 An end-to-end run processed meeting transcripts and checked product capabilities through the Knowledge Brain API.
 
 
 
-\## 5. Test Execution
+\*\*Automated result: 10 tests passed.\*\*
 
 
 
-Run all available tests from the project root:
+\## 5. Test Execution and Results
 
 
 
-`python -m pytest task1\_knowledge\_brain/tests task2\_inbox\_agent/tests task3\_meeting\_to\_sow/tests -v`
+Run all tests from the project root:
 
 
 
-Record the actual test results before submission.
+`python -m pytest -v`
+
+
+
+Latest execution result:
+
+
+
+\- Task 1: 10 passed.
+
+\- Task 2: 10 passed.
+
+\- Task 3: 10 passed.
+
+\- \*\*Total: 30 passed in 40.38 seconds.\*\*
+
+\- Failed tests: 0.
+
+
+
+The current test suite contains 10 tests per task. The assignment target of 20 tests per task has not yet been reached.
 
 
 
