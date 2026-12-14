@@ -1,0 +1,12 @@
+.env
+.venv/
+**/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Generated vector database
+**/data/chroma_db/
+
+# Temporary test image
+large_test.png

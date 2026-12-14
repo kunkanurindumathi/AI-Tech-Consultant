@@ -1,0 +1,33 @@
+Consultant: Today, I would like to clarify the remaining project details.
+
+Client: We expect approximately 500 business listings during the first year.
+
+Consultant: How many membership plans do you need?
+
+Client: We need three plans: Free, Basic, and Premium.
+
+Consultant: Which payment gateway do you prefer?
+
+Client: We would like to use Stripe for online payments.
+
+Consultant: What appointment booking rules do you need?
+
+Client: Customers should be able to select available dates and time slots. Businesses should be able to approve or reject appointment requests.
+
+Consultant: What information should appointment notifications contain?
+
+Client: Customers should receive booking confirmation and cancellation SMS messages.
+
+Consultant: What about customer reviews?
+
+Client: Only registered customers who have completed a transaction should be allowed to submit reviews.
+
+Consultant: Do you need both Android and iOS applications?
+
+Client: Yes. Both applications should support business search, appointment booking, and notifications.
+
+Consultant: Do you have any additional requirements?
+
+Client: We also want an analytics dashboard showing business registrations, membership sales, and appointment statistics.
+
+Consultant: Thank you. We will include these details in the project scope and identify any requirements that need additional development or third-party integrations.

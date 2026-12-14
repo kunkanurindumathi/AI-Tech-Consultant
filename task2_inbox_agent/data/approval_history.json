@@ -1,0 +1,33 @@
+{
+    "test_category": {
+        "unchanged_approvals": 0,
+        "quality_checks": [
+            true,
+            true,
+            true,
+            true,
+            false
+        ]
+    },
+    "logo_and_branding": {
+        "unchanged_approvals": 1,
+        "quality_checks": [
+            true,
+            false,
+            true,
+            true
+        ]
+    },
+    "website_design": {
+        "unchanged_approvals": 0,
+        "quality_checks": []
+    },
+    "membership": {
+        "unchanged_approvals": 0,
+        "quality_checks": []
+    },
+    "payments": {
+        "unchanged_approvals": 0,
+        "quality_checks": []
+    }
+}

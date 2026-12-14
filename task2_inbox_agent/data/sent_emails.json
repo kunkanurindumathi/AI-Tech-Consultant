@@ -1,0 +1,66 @@
+[
+    {
+        "email_id": 1,
+        "customer": "Customer 1",
+        "subject": "How can I change my website logo?",
+        "reply": "Hello Customer 1,\n\nThank you for contacting us.\n\nTo replace your website logo with a new image:\n\n1. Log in to the **Admin Area**.\n2. Go to **Settings \u2192 General Settings**.\n3. Open the **Brand Images** tab.\n4. Find the **Website Logo** section (under Logos).\n5. Click **Replace** (or **Replace Image**) to pick a different image. This opens the file manager, where you can upload a new image or choose one that's already there.\n6. Click **Save** in the bar at the top of the page to save your change.\n\n**Helpful details:**\n- The ideal logo size is **450 x 70px**.\n- Accepted file types are JPG, PNG, GIF, SVG, or WebP.\n- **Max Width** sets the largest width, in pixels, that the logo displays at on your site. If you leave it empty, the image keeps its own width.\n- To crop or resize your image, use the free online tool linked at the top of the Logos section.\n\n**Note:** An uploaded logo image replaces any logo created with the Logo Designer, and it also removes the Logo Slogan. If you need a slogan, the documentation recommends adding it to the logo image itself.\n\nHelpful documentation:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098255-delete-the-website-logo\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045051-design-settings-logo-designer\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000043370-settings-general-settings-brand-images-tab\n\nPlease let us know if you need further assistance.\n\nBest regards,\nSupport Team",
+        "sent_at": "2026-12-13T23:19:23.748978",
+        "status": "simulated_sent"
+    },
+    {
+        "email_id": 2,
+        "customer": "Customer 2",
+        "subject": "My website logo is not displaying",
+        "reply": "Hello Customer 2,\n\nThank you for contacting us.\n\nI can't confirm the exact cause from the documentation, but these are the things it supports checking.\n\n1. **Confirm you uploaded to the right place.** Go to **Settings > General Settings > Brand Images tab**. Check that the image is in the **Website Logo** field, which controls the logo in your site header. The Email Logo, Invoice PDF Logo, Favicon and Social Image fields are separate and won't change the header logo.\n\n2. **Check the Max Width setting.** The website logo has a Max Width setting. If you leave it empty, the image keeps its own width. Make sure the value isn't causing a problem with how the logo displays.\n\n3. **Check the Logo Designer settings.** Go to **Settings > Design Settings > Logo Designer**. The logo icon and icon color only show when there is no logo image. If you see an icon or text instead of your image, the site may not be detecting your uploaded logo. Re-upload it in the Brand Images tab and save.\n\n4. **Make sure the logo wasn't cleared.** Clearing the **Logo Designer** and **Logo Slogan** fields and clicking **Save Changes** is the documented way to delete an uploaded logo image. Check that those fields weren't emptied by mistake.\n\nIf none of this fixes it, the documentation I have doesn't cover other causes, so I'd recommend contacting BD Support directly.\n\nHelpful documentation:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098255-delete-the-website-logo\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045051-design-settings-logo-designer\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000043370-settings-general-settings-brand-images-tab\n\nPlease let us know if you need further assistance.\n\nBest regards,\nSupport Team",
+        "sent_at": "2026-12-13T23:20:25.007893",
+        "status": "simulated_sent"
+    },
+    {
+        "email_id": 3,
+        "customer": "Customer 3",
+        "subject": "Can I use a text logo?",
+        "reply": "Hello Customer 3,\n\nThank you for contacting us.\n\nYes, you can display your website name as a text logo. There are two ways to do this, based on the documentation:\n\n1. **Use the Logo Designer (Settings \u2192 Design Settings \u2192 Logo Designer).** If no logo image is set, the Logo Designer settings apply and you can customize a text-based logo. The available options include:\n   - Logo Title and Logo Slogan\n   - Logo Title Color and Logo Slogan Color\n   - Logo Font Family and Logo Font Size\n   - Display Logo Icon and Select Logo Icon (to add an icon to your text logo)\n\n   The documentation notes that these settings only show up if the website does not have a logo image.\n\n2. **Leave the logo image empty.** In the article on deleting the website logo, the documentation says that after you remove a logo image (Settings \u2192 General Settings \u2192 Brand Images tab \u2192 Website Logo section), the website title is automatically displayed in its place.\n\nThe documentation also describes an AI Logo Generator in the Setup Wizard, where you enter your brand name to generate a logo. I can't confirm from the supplied documentation whether its output is a text-only logo.\n\nHelpful documentation:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045051-design-settings-logo-designer\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098255-delete-the-website-logo\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000108546-setup-wizard-website-ai-logo-generator\n\nPlease let us know if you need further assistance.\n\nBest regards,\nSupport Team",
+        "sent_at": "2026-12-13T23:20:31.615250",
+        "status": "simulated_sent"
+    },
+    {
+        "email_id": 1,
+        "customer": "Customer 1",
+        "subject": "How can I change my website logo?",
+        "reply": "Please follow the steps above to replace your website logo. If the issue continues, contact BD Support for further assistance.",
+        "sent_at": "2026-12-13T23:25:08.135717",
+        "status": "simulated_sent"
+    },
+    {
+        "email_id": 1,
+        "customer": "Customer 1",
+        "subject": "How can I change my website logo?",
+        "reply": "Hello Customer 1,\n\nThank you for contacting us.\n\nTo replace your website logo with a new image:\n\n1. Log in to the **Admin Area**.\n2. Go to **Settings \u2192 General Settings**.\n3. Open the **Brand Images** tab.\n4. Find the **Website Logo** section (in the Logos area).\n5. Click **Replace** (or **Replace Image**) on the current logo. This opens the file manager, where you can upload a new image or pick one that's already there.\n6. Click **Save** in the bar at the top of the page to save the change.\n\n**Helpful details:**\n- The ideal logo size is **450 x 70px**.\n- Accepted file types are **JPG, PNG, GIF, SVG, or WebP**.\n- **Max Width** sets the largest width (in pixels) the logo displays at on your site. If you leave it empty, the image keeps its own width.\n- The documentation links a free online tool at the top of the Logos section that you can use to crop or resize your image.\n\n**Please note:**\n- A logo uploaded here replaces any logo made with the **Logo Designer**, and it also removes the Logo Slogan. If you need a slogan, add it to your logo image.\n- If you remove the logo image (the red X) without uploading a new one, your website title is displayed in its place.\n\nHelpful documentation:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098255-delete-the-website-logo\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045051-design-settings-logo-designer\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000043370-settings-general-settings-brand-images-tab\n\nPlease let us know if you need further assistance.\n\nBest regards,\nSupport Team",
+        "sent_at": "2026-12-14T01:33:57.612908",
+        "status": "simulated_sent"
+    },
+    {
+        "email_id": 2,
+        "customer": "Customer 2",
+        "subject": "My website logo is not displaying",
+        "reply": "Please check that your website logo is uploaded under Settings > General Settings > Brand Images > Website Logo. Also check the Max Width setting and save your changes. If the logo still does not appear, please contact Brilliant Directories support for further assistance.",
+        "sent_at": "2026-12-14T01:34:57.033600",
+        "status": "simulated_sent"
+    },
+    {
+        "email_id": 1,
+        "customer": "Customer 1",
+        "subject": "How can I change my website logo?",
+        "reply": "Hello Customer 1,\n\nThank you for contacting us.\n\n# How to Change Your Website Logo\n\n## Replace the logo with a new image\n\n1. Log in to the **Admin Area**.\n2. Go to **Settings \u2192 General Settings**.\n3. Open the **Brand Images** tab.\n4. Scroll to the **Logos** section and find **Website Logo**.\n5. Click **Replace** (shown as **Replace Image** in some articles) to pick a different image. The file manager opens, where you can upload a new image or choose one that is already there.\n6. Click **Save** in the bar at the top of the page to save the change.\n\nIf no logo has been uploaded yet, the card shows **Upload Image** instead.\n\n## Image recommendations\n\n- **Ideal size:** 450 x 70 px\n- **Accepted file types:** JPG, PNG, GIF, SVG or WebP\n- **Max Width:** This optional setting controls the largest width, in pixels, at which the logo shows on your website. If you leave it empty, the image keeps its own width.\n- **Resizing or cropping:** A free online tool is linked at the top of the Logos section to help you crop or resize your image.\n\n## Good to know\n\n- **Logo Designer:** If your site currently shows a text-based logo made with the Logo Designer (under **Settings \u2192 Design Settings**), an uploaded Website Logo image will replace it.\n- **Slogan:** The uploaded logo also removes the Logo Slogan from the header. If you need a slogan, add it to the logo image itself.\n- **Removing a logo:** You can click the red **X** on the Website Logo card to remove the current logo. The website title is then displayed in its place.\n- **AI Generate:** The Website Logo section also has an **AI Generate** option that creates logo ideas based on your brand's preferences. The documentation I have doesn't cover its steps in detail, so I can't confirm how it works beyond that.\n\nHelpful documentation:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098255-delete-the-website-logo\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045051-design-settings-logo-designer\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000043370-settings-general-settings-brand-images-tab\n\nPlease let us know if you need further assistance.\n\nBest regards,\nSupport Team",
+        "sent_at": "2026-12-14T07:21:53.748856",
+        "status": "simulated_sent"
+    },
+    {
+        "email_id": 3,
+        "customer": "Customer 3",
+        "subject": "Can I use a text logo?",
+        "reply": "Hello Customer 3,\n\nThank you for contacting us.\n\nYes, you can display your website name as a text logo. Brilliant Directories offers two ways to do this.\n\n## Option 1: Remove the logo image so your website title displays\nIf a logo image has been uploaded:\n1. Log in to the Admin Area.\n2. Go to **Settings > General Settings**.\n3. Open the **Brand Images** tab.\n4. Scroll to the **Website Logo** section.\n5. Click the red **X** to remove the current logo.\n\nOnce the logo image is removed, the website title is displayed in its place automatically.\n\n## Option 2: Use the Logo Designer\nGo to **Settings > Design Settings** and open the **Logo Designer** section. This is where you set up a text-based logo. The documentation lists these options:\n- **Logo Designer** and **Logo Slogan** text fields\n- **Logo Title Color**\n- **Logo Slogan Color**\n- **Logo Font Family**\n- **Logo Font Size**\n- **Display Logo Icon**\n- **Select Logo Icon**, to choose the icon used with the logo\n\nClick **Save Changes** after making your edits.\n\n## Important note\nThe Logo Designer settings only show up on your website when no logo image is uploaded. If a logo image is still set under **Brand Images**, it will be used instead of the text logo.\n\nThe documentation I have doesn't cover every detail of each Logo Designer field, so I can't confirm more than what's listed above.\n\nHelpful documentation:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000098255-delete-the-website-logo\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000045051-design-settings-logo-designer\n\nPlease let us know if you need further assistance.\n\nBest regards,\nSupport Team",
+        "sent_at": "2026-12-14T07:22:42.986591",
+        "status": "simulated_sent"
+    }
+]
