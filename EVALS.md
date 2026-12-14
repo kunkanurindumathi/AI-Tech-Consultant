@@ -69,3 +69,30 @@ The automated test target of at least 20 tests per task has been achieved.
 - Inbox email sending is simulated; real email delivery has not been implemented.
 - Expert answers are stored separately from the ChromaDB documentation index and use basic word-overlap matching.
 - The proposal approval gate records approval in the local workflow; it does not send proposals to clients.
+## Model Comparison: Claude Sonnet 5.5 vs Claude Haiku 5.5
+### Method
+- Compared two models using the same three customer questions.
+- Used the same retrieved knowledge articles and system instructions.
+- Each model answered all three questions once.
+- Maximum output was set to 1,000 tokens.
+- Recorded response time, input/output tokens, and estimated API usage cost.
+### Results
+| Metric | Sonnet 5.5 | Haiku 5.5 |
+|---|---:|---:|
+| Successful calls | 3/3 | 3/3 |
+| Average response time | 5.29 sec | 3.05 sec |
+| Total output tokens | 2,085 | 1,927 |
+| Estimated API usage cost | $0.026686 | $0.0012553 |
+Haiku was approximately 42.3% faster and had approximately 95.3% lower estimated API usage cost in this test.
+### Response Quality Observations
+- Logo question: both models provided useful instructions. Sonnet included additional details.
+- Membership question: Haiku completed its response. Sonnet reached the maximum output-token limit and its response was truncated.
+- Mobile design question: both models provided similar, documentation-based guidance.
+### Evaluation Conclusion
+Haiku performed well for these three questions, with lower response time and estimated API usage cost. Sonnet provided additional detail in some responses but reached the output limit on the membership question.
+This is a small qualitative comparison based on three questions and one run per model. It is not a statistically conclusive benchmark. Further testing with more questions is needed.
+### Limitations
+- Response times can vary with network and API conditions.
+- API costs are estimates based on recorded token usage and standard model rates.
+- The comparison does not establish overall model accuracy across all Brilliant Directories topics.
+- The comparison script can be rerun using `python model_comparison.py`.

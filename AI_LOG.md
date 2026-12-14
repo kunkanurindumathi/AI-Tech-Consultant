@@ -24,3 +24,11 @@ AI assistance was used during development to:
 - Model comparison and detailed cost and latency measurements remain future work.
 - Additional edge-case testing and production-readiness improvements are recommended.
 
+## Model Evaluation
+- Compared Claude Sonnet 5.5 and Claude Haiku 5.5 using three identical knowledge-based questions.
+- All six API calls completed successfully.
+- Recorded response time, token usage, and estimated API usage cost.
+- Haiku was faster and had lower estimated API usage cost in this small test.
+- Sonnet reached its 1,000-token output limit on the membership question; this limitation was recorded in EVALS.md.
+- Results were saved in `model_comparison_results.json`.
+- Reproduction command: `python model_comparison.py`.

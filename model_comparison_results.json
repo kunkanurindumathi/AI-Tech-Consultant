@@ -1,0 +1,142 @@
+[
+    {
+        "question": "How can I change my website logo?",
+        "model": "Claude Sonnet 5.5",
+        "model_id": "claude-sonnet-5-5",
+        "answer": "There are two ways to change your logo, depending on whether you want to use an image or a text-based logo.\n\n## Option 1: Upload or replace a logo image\n\n1. Log in to the **Admin Area**.\n2. Go to **Settings → General Settings**.\n3. Open the **Brand Images** tab.\n4. In the **Logos** section, find **Website Logo**. This is the main logo shown in your website header.\n   - If no image is there yet, click **Upload Image**.\n   - If an image is already there, click **Replace** (labeled \"Replace Image\" in some places) to choose a different one.\n5. The file manager opens. You can upload a new image or pick one that is already there.\n6. Click **Save** in the bar at the top of the page.\n\n**Image details:**\n- Ideal size: 450 x 70px\n- Accepted file types: JPG, PNG, GIF, SVG, or WebP\n- **Max Width** (optional): sets the largest width, in pixels, at which the logo shows on your site. Leave it empty to keep the image's own width.\n- To crop or resize an image, use the free online tool linked at the top of the Logos section.\n- The tab also has an **AI Generate** option that creates logo ideas based on your brand's preferences.\n\n## Option 2: Use the text-based Logo Designer\n\nIf you don't have a logo image, the site displays the text from the Logo Designer. To edit it, go to **Settings → Design Settings → Logo Designer**. There you can edit the main title, the Logo Slogan, and the Logo Title Color. The documentation lists further options in this section, but the excerpt I have is cut off, so I can't confirm what else is available.\n\n## Important notes\n- An uploaded Website Logo image **replaces** the Logo Designer logo.\n- Uploading an image also **removes the Logo Slogan**. If you need a slogan, add it to the logo image itself.\n- If you remove the logo image (using the red X), your website title is displayed in its place.",
+        "sources": [
+            {
+                "title": "Delete the Website Logo  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000098255-delete-the-website-logo"
+            },
+            {
+                "title": "Design Settings  Logo Designer  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000045051-design-settings-logo-designer"
+            },
+            {
+                "title": "Settings  General Settings  Brand Images Tab  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000043370-settings-general-settings-brand-images-tab"
+            }
+        ],
+        "input_tokens": 1397,
+        "output_tokens": 637,
+        "response_time_seconds": 4.986,
+        "estimated_cost_usd": 0.009164,
+        "stop_reason": "end_turn",
+        "status": "success"
+    },
+    {
+        "question": "How can I change my website logo?",
+        "model": "Claude Haiku 5.5",
+        "model_id": "claude-haiku-5-5",
+        "answer": "To change your website logo, use the Brand Images tab in the Admin Area:\n\n1. Log in to the Admin Area.\n2. Go to **Settings > General Settings**.\n3. Open the **Brand Images** tab.\n4. In the **Website Logo** section, click **Replace** to choose a different image. If no logo is currently set, click **Upload Image**.\n5. In the file manager, upload a new image or select one that's already there.\n6. Click **Save** in the bar at the top of the page.\n\n**Logo requirements:**\n- **Ideal size:** 450 x 70 px\n- **Accepted file types:** JPG, PNG, GIF, SVG, or WebP\n- **Max Width (optional):** Sets the largest width, in pixels, the logo displays at on the website. Leave it empty to use the image's own width.\n\n**Tip:** To crop or resize your image, use the free online tool linked at the top of the Logos section.\n\n**Important:** An uploaded logo replaces the text-based logo created in the Logo Designer. It also removes the Logo Slogan. If you want a slogan displayed, the documentation recommends adding it to the logo image itself.",
+        "sources": [
+            {
+                "title": "Delete the Website Logo  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000098255-delete-the-website-logo"
+            },
+            {
+                "title": "Design Settings  Logo Designer  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000045051-design-settings-logo-designer"
+            },
+            {
+                "title": "Settings  General Settings  Brand Images Tab  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000043370-settings-general-settings-brand-images-tab"
+            }
+        ],
+        "input_tokens": 1397,
+        "output_tokens": 617,
+        "response_time_seconds": 2.909,
+        "estimated_cost_usd": 0.0004482,
+        "stop_reason": "end_turn",
+        "status": "success"
+    },
+    {
+        "question": "How can I create a membership plan?",
+        "model": "Claude Sonnet 5.5",
+        "model_id": "claude-sonnet-5-5",
+        "answer": "The documentation I have doesn't include the full step-by-step process for creating a membership plan, so I can't confirm the exact navigation or every step. Here is what the excerpts do confirm.\n\n**Relevant articles**\n- How to Create New Membership Plans - Add Free or Paid Membership Plans: https://support.brilliantdirectories.com/support/solutions/articles/12000046487-how-to-create-new-membership-plans-add-free-or-paid-membership-plans\n- Guide 4. How to Add Membership Plans in Admin Area: https://support.brilliantdirectories.com/support/solutions/articles/12000065945-guide-4-how-to-add-membership-plans-in-admin-area\n- Finance Membership Plans - Sign Ups & Upgrades (a reference for the plan settings): https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades\n\n**Settings confirmed in the excerpts (Sign Ups & Upgrades tab)**\n- **Sign Up Email Sent:** This is the email members receive automatically right after they sign up. For a free plan, the documentation says to select the \"Welcome-basic\" template (Action-required verify your email).\n- **After Sign Up, Set Account Status As:** For the free plan setup described, set this to \"Inactive Account, Requires Email Verification\". Members must then verify their email address before their account becomes active.\n- **Disable Public Sign Ups Pages For This Membership Plan?** If set to \"Yes\", no public sign-up page exists for the plan. This is useful for an admin plan that visitors shouldn't sign up for.\n- **Free trial options:** Settings exist for free trial periods, both for new sign-ups and for plan changes.\n\n**Testing the plan**\nWhen setup is finished, create a test member by clicking the **\"Sign Up Page\"** button. In the free plan example, the \"Select a Payment Option\" section no longer appears. Instead, the form asks only for an email and password.\n\n**Payment-related guides**\nThe article also",
+        "sources": [
+            {
+                "title": "How to Create New Membership Plans - Add Free or Paid Membership Plans  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046487-how-to-create-new-membership-plans-add-free-or-paid-membership-plans"
+            },
+            {
+                "title": "Guide 4. How to Add Membership Plans in Admin Area  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000065945-guide-4-how-to-add-membership-plans-in-admin-area"
+            },
+            {
+                "title": "Finance  Membership Plans - Sign Ups & Upgrades  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades"
+            }
+        ],
+        "input_tokens": 1140,
+        "output_tokens": 1000,
+        "response_time_seconds": 7.511,
+        "estimated_cost_usd": 0.01228,
+        "stop_reason": "max_tokens",
+        "status": "success"
+    },
+    {
+        "question": "How can I create a membership plan?",
+        "model": "Claude Haiku 5.5",
+        "model_id": "claude-haiku-5-5",
+        "answer": "Based on the available documentation, you create membership plans in the Admin Area, and the plan's settings are configured under Finance. The excerpts don't include the complete step-by-step process, so I can only confirm part of it.\n\n**What the documentation confirms:**\n\n1. **Start in the Admin Area.** The guide \"How to Add Membership Plans in Admin Area\" covers adding plans there. The excerpt I have doesn't include its steps, so I can't confirm the exact clicks.\n\n2. **Configure plan settings under Finance > Membership Plans > Sign Ups & Upgrades.** This section includes:\n   - **Free trial options** for new sign-ups and plan changes, including enabling a trial and setting the number of trial days.\n   - **Sign Up Settings**, such as \"Disable Public Sign Ups Pages For This Membership Plan?\" If set to \"yes,\" no public signup page is created for that plan. This is useful for admin-only plans.\n   - **Sign Up Email Sent**, which sets the email members receive after signing up. For free plans, the documentation references the \"Welcome-basic\" template.\n   - **After Sign Up, Set Account Status As**, which can be set to \"Inactive Account, Requires Email Verification\" so members must verify their email before their account becomes active.\n\n3. **Test the plan.** After setup, create a test member by clicking the \"Sign Up Page\" button. The \"Select a Payment Option\" section won't appear, and the form will ask for an email and password.\n\n**Related setup for payments and pricing:**\n- Recurring payments: see \"Setting up Recurring Payments\"\n- One-time subscriptions: see \"Setting up One Time Payments\"\n- Pricing shown on the /join page: see \"Side-By-Side Pricing Plans\" and \"How To Link Membership Plans To The Price Matrix\"\n\nFor the complete step-by-step process, including where to click to create the plan initially, please refer to the full article \"How to Create New Membership Plans - Add Free or Paid Membership Plans\" or \"Guide 4: How to Add Membership Plans in Admin Area.\"",
+        "sources": [
+            {
+                "title": "How to Create New Membership Plans - Add Free or Paid Membership Plans  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046487-how-to-create-new-membership-plans-add-free-or-paid-membership-plans"
+            },
+            {
+                "title": "Guide 4. How to Add Membership Plans in Admin Area  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000065945-guide-4-how-to-add-membership-plans-in-admin-area"
+            },
+            {
+                "title": "Finance  Membership Plans - Sign Ups & Upgrades  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000048891-finance-membership-plans-sign-ups-upgrades"
+            }
+        ],
+        "input_tokens": 1140,
+        "output_tokens": 915,
+        "response_time_seconds": 4.177,
+        "estimated_cost_usd": 0.0005715,
+        "stop_reason": "end_turn",
+        "status": "success"
+    },
+    {
+        "question": "How can I customize the mobile design of my website?",
+        "model": "Claude Sonnet 5.5",
+        "model_id": "claude-sonnet-5-5",
+        "answer": "Based on the documentation provided, you can customize part of your site's mobile design through the **Header Design** settings, specifically the **Header Mobile-View Settings**.\n\n**Where to find it:** Design Settings → Header Design → Header Mobile-View Settings. The documentation doesn't give the full menu path, so I can't confirm the exact navigation steps beyond this section name.\n\n**What you can control:** These settings apply to all mobile devices. They let you hide or display the following header sections on mobile:\n\n1. **Website Header** – show or hide the header on mobile.\n2. **Website Logo** – select how the logo appears in mobile view.\n3. **Mini-Nav Links** – choose one of:\n   - Display on Mobile\n   - Hide on Mobile\n   - Use as Mobile Main Menu\n4. **Header Search** – choose one of:\n   - Display on Mobile\n   - Compact on Mobile\n   - Hide on Mobile\n\n**Limitations of this answer:** The documentation I have covers only the header's mobile settings. I can't confirm whether other mobile design options exist, such as for the footer, page content, or fonts. I also can't confirm the specific options available for the Website Logo and Website Header settings beyond what is listed above.\n\nIf you need to customize other parts of your mobile design, please check the full Design Settings documentation or contact Brilliant Directories support.",
+        "sources": [
+            {
+                "title": "Design Settings  Header Design  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000044979-design-settings-header-design"
+            }
+        ],
+        "input_tokens": 381,
+        "output_tokens": 448,
+        "response_time_seconds": 3.363,
+        "estimated_cost_usd": 0.005242,
+        "stop_reason": "end_turn",
+        "status": "success"
+    },
+    {
+        "question": "How can I customize the mobile design of my website?",
+        "model": "Claude Haiku 5.5",
+        "model_id": "claude-haiku-5-5",
+        "answer": "The available documentation only covers part of mobile customization: the **Header Mobile-View Settings** under Design Settings > Header Design. These settings apply to all mobile devices and let you control these sections:\n\n1. **Website Header:** Show or hide the header on mobile.\n2. **Website Logo:** Choose how the logo appears in mobile view.\n3. **Mini-Nav Links:** Choose one of three options:\n   - Display on Mobile\n   - Hide on Mobile\n   - Use as Mobile Main Menu\n4. **Header Search:** Choose one of three options:\n   - Display on Mobile\n   - Compact on Mobile\n   - Hide on Mobile\n\nThe documentation excerpt does not include the exact navigation path to these settings beyond the article title, or the specific steps for saving changes. It also doesn't cover other mobile customization options, such as mobile-specific colors, fonts, or layouts for other sections of the site. I can't confirm whether those options exist, so please check the Design Settings documentation or contact Brilliant Directories support for details.",
+        "sources": [
+            {
+                "title": "Design Settings  Header Design  Brilliant Directories Documentation  BD Support",
+                "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000044979-design-settings-header-design"
+            }
+        ],
+        "input_tokens": 381,
+        "output_tokens": 395,
+        "response_time_seconds": 2.067,
+        "estimated_cost_usd": 0.0002356,
+        "stop_reason": "end_turn",
+        "status": "success"
+    }
+]
